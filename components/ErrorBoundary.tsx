@@ -10,6 +10,7 @@ interface State {
 }
 
 export class ErrorBoundary extends Component<Props, State> {
+  declare props: Readonly<Props>;
   state: State = {
     hasError: false,
     error: undefined,
